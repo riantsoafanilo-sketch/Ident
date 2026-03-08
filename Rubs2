@@ -1,0 +1,24 @@
+Algorithme identité 
+variable a,b,c,d,e: chaîne
+               h,i: reel
+Début
+	ecrire('Veuillez entrer votre nom de famille:')
+	lire(a)
+	ecrire('Ecrivez votre prénom usuel:')
+	lire(b)
+	ecrire('Inserez âge:')
+	lire(h)
+	    si h<18 alors ecrire('ce programme est dangereux ')
+	    	       
+	    finsi     
+	ecrire('\nDonnez votre numéro de téléphone :')
+	lire(i)
+	ecrire('Entrer votre domicile :')
+	lire(c)
+	ecrire('votre nationalité :')
+	lire(d)
+	ecrire('Université:')
+	lire(e)
+	ecrire('BIENVENU:')
+	afficher(b)
+Fin
